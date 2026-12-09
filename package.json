@@ -1,0 +1,11 @@
+{
+    "name": "shareplay",
+    "private": true,
+    "scripts": {
+        "dev:server": "pnpm --filter server dev",
+        "dev:web": "pnpm --filter listener-web dev",
+        "build:server": "pnpm --filter server build",
+        "build:web": "pnpm --filter listener-web build"
+    },
+    "packageManager": "pnpm@8.15.0"
+}
